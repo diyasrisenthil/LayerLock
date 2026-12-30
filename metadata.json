@@ -1,0 +1,6 @@
+{
+  "name": "LayerLock",
+  "description": "Evidence-driven underground pipeline construction verification, stage locking, and accountability platform. Verify Before You Bury.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
